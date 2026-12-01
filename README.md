@@ -102,3 +102,13 @@ start http://127.0.0.1:8123/index.html
 - `shots/mobile_sheet.png` —— 手机端设置抽屉展开
 - `shots/mobile_focus.png` —— 手机端散开态
 - `shots/mobile_live_pages.png` —— 手机直接访问 GitHub Pages 线上版
+
+
+---
+
+## 在线体验
+
+- 直接打开：https://nticdgfd.github.io/christmas-tree-v17.6/
+- 依赖已全部本地化到 `vendor/`（three r160、MediaPipe tasks-vision 0.10.3、手部关键点模型），不再依赖 jsdelivr，离线可加载。
+- 摄像头手势需 https 安全上下文，GitHub Pages 默认满足。
+
